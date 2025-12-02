@@ -1,5 +1,8 @@
 package com.test.entities;
 
+import jakarta.persistence.Entity;
+
+@Entity
 public class MotorcycleEntity extends VehicleEntity {
 
     private boolean hasSideCar;
